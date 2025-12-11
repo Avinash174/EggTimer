@@ -9,7 +9,13 @@
 import UIKit
 
 class ViewController: UIViewController {
+    let siftTime=5
+    let mediumTime=7
+    let hardTime=10
+    @IBAction func hardnessselected(_ sender: UIButton) {
     
-
-
+        let hardness=sender.currentTitle
+        
+    }
+    
 }
